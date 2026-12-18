@@ -1,276 +1,126 @@
+/* SERVICE PARTNERS PAGE */
 
-/* VRIKSHAMITRA - Expert Network */
-
-.experts-page {
+.partners-page {
   min-height: 100vh;
-  padding: 28px 7%;
   background: #f5f4ed;
   color: #174c35;
 }
 
-.experts-header {
+.partners-header {
+  padding: 24px 7%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  margin-bottom: 65px;
+  justify-content: space-between;
+  background: #ffffff;
 }
 
-.experts-header .back-link {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+.partners-header a {
   color: #174c35;
   text-decoration: none;
   font-weight: 600;
 }
 
-.experts-brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 19px;
-  letter-spacing: 1px;
-}
-
-.experts-hero {
-  max-width: 850px;
-  margin: 0 auto 75px;
+.partners-hero {
+  padding: 85px 7%;
   text-align: center;
+  background: linear-gradient(135deg, #174c35, #286b48);
+  color: white;
 }
 
-.experts-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: #4b8055;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
+.partners-hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  margin-bottom: 18px;
 }
 
-.experts-hero h1 {
-  margin: 20px 0;
-  font-size: clamp(2.3rem, 5vw, 3.8rem);
-}
-
-.experts-hero p {
-  max-width: 700px;
+.partners-hero p {
+  max-width: 720px;
   margin: auto;
-  color: #68776c;
   line-height: 1.8;
+  color: #e4f0e6;
 }
 
-.expert-section-heading {
-  max-width: 700px;
-  margin: 0 auto 35px;
-  text-align: center;
+.partner-benefits,
+.partner-categories,
+.partner-registration {
+  padding: 65px 7%;
 }
 
-.expert-section-heading > span {
-  color: #4b8055;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-.expert-section-heading h2 {
-  margin: 12px 0;
-  font-size: 30px;
-}
-
-.expert-section-heading p {
-  color: #68776c;
-  line-height: 1.7;
-}
-
-.expert-role-grid {
+.partner-benefits-grid,
+.partner-category-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
-  max-width: 1100px;
-  margin: auto;
+  margin-top: 30px;
 }
 
-.expert-role-card {
-  padding: 28px;
-  border: 1px solid #e2e9df;
-  border-radius: 17px;
+.partner-benefit-card,
+.partner-category-card {
   background: white;
-  box-shadow: 0 8px 25px rgba(23, 76, 53, 0.05);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(23, 76, 53, 0.07);
 }
 
-.expert-role-icon {
-  width: 48px;
-  height: 48px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 12px;
-  background: #e5efdf;
-  color: #39734d;
+.partner-registration {
+  background: #eaf1e8;
 }
 
-.expert-role-card h3 {
-  margin: 18px 0 10px;
-  font-size: 18px;
-}
-
-.expert-role-card p {
-  color: #68776c;
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.expert-join-section {
+.partner-form {
   max-width: 850px;
-  margin: 90px auto 0;
-}
-
-.expert-form {
+  margin: 30px auto 0;
   padding: 35px;
-  border: 1px solid #e2e9df;
-  border-radius: 20px;
   background: white;
-  box-shadow: 0 12px 35px rgba(23, 76, 53, 0.06);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(23, 76, 53, 0.08);
 }
 
-.expert-form-heading {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  margin: 30px 0 22px;
-  color: #39734d;
-}
-
-.expert-form-heading:first-child {
-  margin-top: 0;
-}
-
-.expert-form-heading h3 {
-  color: #174c35;
-  font-size: 19px;
-}
-
-.expert-form label {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  margin-bottom: 22px;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.expert-form input,
-.expert-form select,
-.expert-form textarea {
+.partner-form input,
+.partner-form select,
+.partner-form textarea {
   width: 100%;
   padding: 14px;
-  border: 1px solid #dce5da;
-  border-radius: 10px;
-  background: white;
-  color: #174c35;
+  margin: 8px 0 18px;
+  border: 1px solid #d5dfd4;
+  border-radius: 9px;
   font: inherit;
-  font-weight: 400;
-  outline: none;
 }
 
-.expert-form input:focus,
-.expert-form select:focus,
-.expert-form textarea:focus {
-  border-color: #4b8055;
-  box-shadow: 0 0 0 3px rgba(75, 128, 85, 0.1);
-}
-
-.expert-form textarea {
+.partner-form textarea {
+  min-height: 120px;
   resize: vertical;
 }
 
-.expert-privacy {
-  margin: 18px 0;
-  color: #77847a;
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-.expert-submit {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  padding: 16px;
-  border: none;
-  border-radius: 11px;
+.partner-form button {
   background: #174c35;
   color: white;
-  font-weight: 700;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 28px;
+  font-weight: 600;
   cursor: pointer;
 }
 
-.expert-success {
-  padding: 45px 25px;
-  border-radius: 18px;
-  background: white;
-  text-align: center;
+.partner-form button:hover {
+  background: #286b48;
 }
 
-.expert-success svg {
-  color: #39734d;
-}
-
-.expert-success p {
-  color: #68776c;
-  line-height: 1.7;
-}
-
-.expert-success button {
-  display: block;
-  margin: 22px auto;
-  padding: 13px 22px;
-  border: none;
-  border-radius: 9px;
-  background: #174c35;
-  color: white;
-  cursor: pointer;
-}
-
-.expert-success a {
-  color: #39734d;
-  text-decoration: none;
-}
-
-.experts-footer {
-  margin-top: 65px;
-  padding: 25px;
-  color: #849087;
-  text-align: center;
-  font-size: 13px;
-}
-
-@media (max-width: 850px) {
-  .expert-role-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 600px) {
-  .experts-page {
-    padding: 22px 5%;
-  }
-
-  .experts-header {
-    margin-bottom: 45px;
-  }
-
-  .experts-brand {
-    font-size: 14px;
-  }
-
-  .expert-role-grid {
+@media (max-width: 768px) {
+  .partner-benefits-grid,
+  .partner-category-grid {
     grid-template-columns: 1fr;
   }
 
-  .expert-form {
-    padding: 23px 18px;
+  .partners-hero {
+    padding: 60px 6%;
+  }
+
+  .partner-registration,
+  .partner-benefits,
+  .partner-categories {
+    padding: 45px 6%;
+  }
+
+  .partner-form {
+    padding: 22px;
   }
 }
