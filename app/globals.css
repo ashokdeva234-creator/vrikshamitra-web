@@ -1,21 +1,21 @@
 
-/* VRIKSHAMITRA - Adopt a Tree */
+/* VRIKSHAMITRA - Expert Network */
 
-.adopt-page {
+.experts-page {
   min-height: 100vh;
   padding: 28px 7%;
   background: #f5f4ed;
   color: #174c35;
 }
 
-.adopt-header {
+.experts-header {
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
   margin-bottom: 65px;
 }
 
-.adopt-header .back-link {
+.experts-header .back-link {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -24,7 +24,7 @@
   font-weight: 600;
 }
 
-.adopt-brand {
+.experts-brand {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -32,13 +32,13 @@
   letter-spacing: 1px;
 }
 
-.adopt-hero {
+.experts-hero {
   max-width: 850px;
-  margin: 0 auto 65px;
+  margin: 0 auto 75px;
   text-align: center;
 }
 
-.adopt-eyebrow {
+.experts-eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -48,82 +48,42 @@
   letter-spacing: 2px;
 }
 
-.adopt-hero h1 {
+.experts-hero h1 {
   margin: 20px 0;
   font-size: clamp(2.3rem, 5vw, 3.8rem);
 }
 
-.adopt-hero p {
-  max-width: 680px;
-  margin: 0 auto 30px;
+.experts-hero p {
+  max-width: 700px;
+  margin: auto;
   color: #68776c;
   line-height: 1.8;
 }
 
-.adopt-hero-button {
-  display: inline-block;
-  padding: 15px 25px;
-  border-radius: 10px;
-  background: #174c35;
-  color: white;
-  text-decoration: none;
-  font-weight: 600;
-}
-
-.adopt-benefits {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  margin: 0 auto 80px;
-  max-width: 1100px;
-}
-
-.adopt-benefits > div {
-  padding: 30px 22px;
-  border: 1px solid #e2e9df;
-  border-radius: 16px;
-  background: white;
-  text-align: center;
-}
-
-.adopt-benefits svg {
-  color: #4b8055;
-}
-
-.adopt-benefits h3 {
-  margin: 15px 0 8px;
-}
-
-.adopt-benefits p {
-  color: #7a897d;
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.adopt-section-heading {
+.expert-section-heading {
   max-width: 700px;
   margin: 0 auto 35px;
   text-align: center;
 }
 
-.adopt-section-heading > span {
+.expert-section-heading > span {
   color: #4b8055;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
 }
 
-.adopt-section-heading h2 {
+.expert-section-heading h2 {
   margin: 12px 0;
   font-size: 30px;
 }
 
-.adopt-section-heading p {
+.expert-section-heading p {
   color: #68776c;
   line-height: 1.7;
 }
 
-.adopt-tree-grid {
+.expert-role-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
@@ -131,76 +91,42 @@
   margin: auto;
 }
 
-.adopt-tree-card {
-  overflow: hidden;
+.expert-role-card {
+  padding: 28px;
   border: 1px solid #e2e9df;
-  border-radius: 18px;
+  border-radius: 17px;
   background: white;
-  box-shadow: 0 8px 25px rgba(23, 76, 53, 0.06);
+  box-shadow: 0 8px 25px rgba(23, 76, 53, 0.05);
 }
 
-.adopt-tree-art {
-  min-height: 175px;
+.expert-role-icon {
+  width: 48px;
+  height: 48px;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  border-radius: 12px;
   background: #e5efdf;
+  color: #39734d;
 }
 
-.adopt-tree-art span {
-  font-size: 75px;
+.expert-role-card h3 {
+  margin: 18px 0 10px;
+  font-size: 18px;
 }
 
-.adopt-tree-content {
-  padding: 22px;
-}
-
-.adopt-tree-content h3 {
-  margin: 0 0 6px;
-  font-size: 22px;
-}
-
-.adopt-tree-content em {
-  color: #7a897d;
-  font-size: 13px;
-}
-
-.adopt-tree-content p {
+.expert-role-card p {
   color: #68776c;
-  line-height: 1.6;
   font-size: 14px;
+  line-height: 1.7;
 }
 
-.adopt-location {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  color: #637469;
-  font-size: 13px;
-  margin: 15px 0;
-}
-
-.adopt-tree-content button {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  padding: 13px;
-  border: none;
-  border-radius: 9px;
-  background: #174c35;
-  color: white;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.adoption-form-section {
+.expert-join-section {
   max-width: 850px;
   margin: 90px auto 0;
 }
 
-.adoption-form {
+.expert-form {
   padding: 35px;
   border: 1px solid #e2e9df;
   border-radius: 20px;
@@ -208,7 +134,24 @@
   box-shadow: 0 12px 35px rgba(23, 76, 53, 0.06);
 }
 
-.adoption-form label {
+.expert-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 30px 0 22px;
+  color: #39734d;
+}
+
+.expert-form-heading:first-child {
+  margin-top: 0;
+}
+
+.expert-form-heading h3 {
+  color: #174c35;
+  font-size: 19px;
+}
+
+.expert-form label {
   display: flex;
   flex-direction: column;
   gap: 9px;
@@ -217,9 +160,9 @@
   font-weight: 600;
 }
 
-.adoption-form input,
-.adoption-form select,
-.adoption-form textarea {
+.expert-form input,
+.expert-form select,
+.expert-form textarea {
   width: 100%;
   padding: 14px;
   border: 1px solid #dce5da;
@@ -231,22 +174,29 @@
   outline: none;
 }
 
-.adoption-form input:focus,
-.adoption-form select:focus,
-.adoption-form textarea:focus {
+.expert-form input:focus,
+.expert-form select:focus,
+.expert-form textarea:focus {
   border-color: #4b8055;
   box-shadow: 0 0 0 3px rgba(75, 128, 85, 0.1);
 }
 
-.adoption-form textarea {
+.expert-form textarea {
   resize: vertical;
 }
 
-.adoption-submit {
+.expert-privacy {
+  margin: 18px 0;
+  color: #77847a;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.expert-submit {
   width: 100%;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
   gap: 10px;
   padding: 16px;
   border: none;
@@ -257,30 +207,23 @@
   cursor: pointer;
 }
 
-.adopt-disclaimer {
-  margin-top: 18px;
-  color: #7a897d;
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-.adopt-success {
+.expert-success {
   padding: 45px 25px;
   border-radius: 18px;
   background: white;
   text-align: center;
 }
 
-.adopt-success svg {
+.expert-success svg {
   color: #39734d;
 }
 
-.adopt-success p {
+.expert-success p {
   color: #68776c;
   line-height: 1.7;
 }
 
-.adopt-success button {
+.expert-success button {
   display: block;
   margin: 22px auto;
   padding: 13px 22px;
@@ -291,12 +234,12 @@
   cursor: pointer;
 }
 
-.adopt-success a {
+.expert-success a {
   color: #39734d;
   text-decoration: none;
 }
 
-.adopt-footer {
+.experts-footer {
   margin-top: 65px;
   padding: 25px;
   color: #849087;
@@ -305,30 +248,29 @@
 }
 
 @media (max-width: 850px) {
-  .adopt-tree-grid {
+  .expert-role-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 600px) {
-  .adopt-page {
+  .experts-page {
     padding: 22px 5%;
   }
 
-  .adopt-header {
+  .experts-header {
     margin-bottom: 45px;
   }
 
-  .adopt-brand {
+  .experts-brand {
     font-size: 14px;
   }
 
-  .adopt-benefits,
-  .adopt-tree-grid {
+  .expert-role-grid {
     grid-template-columns: 1fr;
   }
 
-  .adoption-form {
+  .expert-form {
     padding: 23px 18px;
   }
 }
