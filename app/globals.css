@@ -1,30 +1,30 @@
 
-/* VRIKSHAMITRA - Report a Tree */
+/* VRIKSHAMITRA - Adopt a Tree */
 
-.report-page {
+.adopt-page {
   min-height: 100vh;
   padding: 28px 7%;
   background: #f5f4ed;
   color: #174c35;
 }
 
-.report-header {
+.adopt-header {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   margin-bottom: 65px;
 }
 
-.report-header .back-link {
+.adopt-header .back-link {
   display: flex;
   align-items: center;
   gap: 8px;
-  text-decoration: none;
   color: #174c35;
+  text-decoration: none;
   font-weight: 600;
 }
 
-.report-brand {
+.adopt-brand {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -32,13 +32,13 @@
   letter-spacing: 1px;
 }
 
-.report-hero {
-  max-width: 720px;
-  margin: 0 auto 40px;
+.adopt-hero {
+  max-width: 850px;
+  margin: 0 auto 65px;
   text-align: center;
 }
 
-.report-eyebrow {
+.adopt-eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -48,43 +48,167 @@
   letter-spacing: 2px;
 }
 
-.report-hero h1 {
-  margin: 18px 0;
-  font-size: clamp(2.2rem, 5vw, 3.5rem);
+.adopt-hero h1 {
+  margin: 20px 0;
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
 }
 
-.report-hero p {
+.adopt-hero p {
+  max-width: 680px;
+  margin: 0 auto 30px;
   color: #68776c;
   line-height: 1.8;
 }
 
-.report-form {
-  max-width: 850px;
-  margin: auto;
-  padding: 38px;
-  background: white;
+.adopt-hero-button {
+  display: inline-block;
+  padding: 15px 25px;
+  border-radius: 10px;
+  background: #174c35;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.adopt-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin: 0 auto 80px;
+  max-width: 1100px;
+}
+
+.adopt-benefits > div {
+  padding: 30px 22px;
   border: 1px solid #e2e9df;
-  border-radius: 22px;
-  box-shadow: 0 12px 35px rgba(23, 76, 53, 0.06);
+  border-radius: 16px;
+  background: white;
+  text-align: center;
 }
 
-.form-heading {
-  margin-bottom: 22px;
+.adopt-benefits svg {
+  color: #4b8055;
 }
 
-.form-heading h2 {
+.adopt-benefits h3 {
+  margin: 15px 0 8px;
+}
+
+.adopt-benefits p {
+  color: #7a897d;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.adopt-section-heading {
+  max-width: 700px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.adopt-section-heading > span {
+  color: #4b8055;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.adopt-section-heading h2 {
+  margin: 12px 0;
+  font-size: 30px;
+}
+
+.adopt-section-heading p {
+  color: #68776c;
+  line-height: 1.7;
+}
+
+.adopt-tree-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.adopt-tree-card {
+  overflow: hidden;
+  border: 1px solid #e2e9df;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(23, 76, 53, 0.06);
+}
+
+.adopt-tree-art {
+  min-height: 175px;
   display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 10px;
+  background: #e5efdf;
+}
+
+.adopt-tree-art span {
+  font-size: 75px;
+}
+
+.adopt-tree-content {
+  padding: 22px;
+}
+
+.adopt-tree-content h3 {
+  margin: 0 0 6px;
   font-size: 22px;
 }
 
-.form-heading p {
+.adopt-tree-content em {
   color: #7a897d;
+  font-size: 13px;
+}
+
+.adopt-tree-content p {
+  color: #68776c;
+  line-height: 1.6;
   font-size: 14px;
 }
 
-.report-form label {
+.adopt-location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #637469;
+  font-size: 13px;
+  margin: 15px 0;
+}
+
+.adopt-tree-content button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #174c35;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.adoption-form-section {
+  max-width: 850px;
+  margin: 90px auto 0;
+}
+
+.adoption-form {
+  padding: 35px;
+  border: 1px solid #e2e9df;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 35px rgba(23, 76, 53, 0.06);
+}
+
+.adoption-form label {
   display: flex;
   flex-direction: column;
   gap: 9px;
@@ -93,117 +217,72 @@
   font-weight: 600;
 }
 
-.report-form input,
-.report-form select,
-.report-form textarea {
+.adoption-form input,
+.adoption-form select,
+.adoption-form textarea {
   width: 100%;
   padding: 14px;
   border: 1px solid #dce5da;
   border-radius: 10px;
-  background: #fff;
+  background: white;
   color: #174c35;
   font: inherit;
   font-weight: 400;
   outline: none;
 }
 
-.report-form input:focus,
-.report-form select:focus,
-.report-form textarea:focus {
+.adoption-form input:focus,
+.adoption-form select:focus,
+.adoption-form textarea:focus {
   border-color: #4b8055;
   box-shadow: 0 0 0 3px rgba(75, 128, 85, 0.1);
 }
 
-.report-form textarea {
+.adoption-form textarea {
   resize: vertical;
 }
 
-.report-form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-}
-
-.form-divider {
-  height: 1px;
-  background: #e8eee6;
-  margin: 35px 0;
-}
-
-.photo-upload {
-  min-height: 170px;
-  align-items: center;
-  justify-content: center;
-  padding: 25px;
-  border: 2px dashed #b9d9a5;
-  border-radius: 15px;
-  background: #f7faf4;
-  color: #39734d;
-  text-align: center;
-  cursor: pointer;
-}
-
-.photo-upload input {
-  max-width: 240px;
-  padding: 8px;
-  border: none;
-  background: transparent;
-}
-
-.photo-upload span {
-  font-size: 12px;
-  color: #7a897d;
-}
-
-.report-privacy,
-.report-disclaimer {
-  color: #77847a;
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-.report-submit {
+.adoption-submit {
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin: 22px 0 15px;
   padding: 16px;
   border: none;
-  border-radius: 12px;
+  border-radius: 11px;
   background: #174c35;
   color: white;
-  font-size: 15px;
   font-weight: 700;
   cursor: pointer;
 }
 
-.report-submit:hover {
-  background: #28623c;
+.adopt-disclaimer {
+  margin-top: 18px;
+  color: #7a897d;
+  font-size: 12px;
+  line-height: 1.7;
 }
 
-.report-success {
-  max-width: 650px;
-  margin: 50px auto;
-  padding: 50px 30px;
-  border-radius: 20px;
+.adopt-success {
+  padding: 45px 25px;
+  border-radius: 18px;
   background: white;
   text-align: center;
 }
 
-.report-success svg {
+.adopt-success svg {
   color: #39734d;
 }
 
-.report-success p {
+.adopt-success p {
   color: #68776c;
   line-height: 1.7;
 }
 
-.report-success button {
+.adopt-success button {
   display: block;
-  margin: 25px auto 15px;
+  margin: 22px auto;
   padding: 13px 22px;
   border: none;
   border-radius: 9px;
@@ -212,38 +291,44 @@
   cursor: pointer;
 }
 
-.report-success a {
+.adopt-success a {
   color: #39734d;
   text-decoration: none;
 }
 
-.report-footer {
-  margin-top: 60px;
+.adopt-footer {
+  margin-top: 65px;
   padding: 25px;
-  text-align: center;
   color: #849087;
+  text-align: center;
   font-size: 13px;
 }
 
-@media (max-width: 650px) {
-  .report-page {
+@media (max-width: 850px) {
+  .adopt-tree-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .adopt-page {
     padding: 22px 5%;
   }
 
-  .report-header {
+  .adopt-header {
     margin-bottom: 45px;
   }
 
-  .report-brand {
+  .adopt-brand {
     font-size: 14px;
   }
 
-  .report-form {
-    padding: 23px 18px;
+  .adopt-benefits,
+  .adopt-tree-grid {
+    grid-template-columns: 1fr;
   }
 
-  .report-form-row {
-    grid-template-columns: 1fr;
-    gap: 0;
+  .adoption-form {
+    padding: 23px 18px;
   }
 }
