@@ -1,32 +1,88 @@
 
 import {
   TreePine,
-  ArrowRight,
   Leaf,
   Heart,
   ShieldCheck,
   MapPin,
+  ArrowRight,
+  Sprout,
+  Users,
+  Building2,
+  ClipboardCheck,
+  Globe2,
+  HandHeart,
+  Trees,
+  Recycle,
 } from "lucide-react";
 
-const features = [
+const pathways = [
   {
     icon: TreePine,
     title: "Report a Tree",
     description:
-      "Give trees facing removal a chance at a new beginning.",
+      "Register a tree that may need relocation and help us explore responsible options.",
+    link: "#get-involved",
+    action: "Report a tree",
   },
   {
     icon: Heart,
     title: "Adopt a Tree",
     description:
-      "Provide a suitable location for a tree to grow and thrive.",
+      "Offer a suitable location where a tree can continue growing and thriving.",
+    link: "#get-involved",
+    action: "Become an adopter",
   },
   {
     icon: ShieldCheck,
-    title: "Expert Assessment",
+    title: "Expert Network",
     description:
-      "Connect with qualified professionals for responsible relocation.",
+      "Connect with qualified professionals for tree assessments and guidance.",
+    link: "#professionals",
+    action: "Explore experts",
   },
+  {
+    icon: Sprout,
+    title: "Service Partners",
+    description:
+      "Join our network of professionals supporting responsible tree relocation.",
+    link: "#professionals",
+    action: "Become a partner",
+  },
+];
+
+const audiences = [
+  {
+    icon: Users,
+    title: "Individuals & Communities",
+    description:
+      "Protect trees around homes, neighbourhoods and community spaces.",
+  },
+  {
+    icon: Building2,
+    title: "Businesses & Industries",
+    description:
+      "Explore responsible tree conservation solutions for development projects.",
+  },
+  {
+    icon: HandHeart,
+    title: "CSR & NGOs",
+    description:
+      "Participate in meaningful conservation and green initiatives.",
+  },
+  {
+    icon: Globe2,
+    title: "Government & Institutions",
+    description:
+      "Connect with conservation professionals and coordinated tree-care networks.",
+  },
+];
+
+const principles = [
+  "Preserve existing trees whenever possible.",
+  "Assess relocation feasibility before recommending action.",
+  "Match trees with suitable receiving locations.",
+  "Encourage continued care and health monitoring.",
 ];
 
 export default function Home() {
@@ -41,18 +97,19 @@ export default function Home() {
         <nav>
           <a href="#about">About</a>
           <a href="#how-it-works">How It Works</a>
-          <a href="#get-involved">Get Involved</a>
+          <a href="#services">Services</a>
+          <a href="#professionals">Partners</a>
         </nav>
 
         <a href="#get-involved" className="nav-button">
-          Join the Mission
+          Join Us <ArrowRight size={16} />
         </a>
       </header>
 
       <section className="hero">
         <div className="hero-content">
           <span className="eyebrow">
-            <Leaf size={16} /> INDIA'S TREE RELOCATION NETWORK
+            <Leaf size={17} /> INDIA'S TREE RELOCATION & CONSERVATION NETWORK
           </span>
 
           <h1>
@@ -62,14 +119,15 @@ export default function Home() {
           </h1>
 
           <p>
-            Connecting trees in need with people, places
-            and experts who can help protect their future.
-            Together, let's build a greener tomorrow.
+            A tree is more than a part of the landscape.
+            It is a living legacy. We connect people,
+            suitable locations and professionals to
+            support responsible tree conservation.
           </p>
 
           <div className="hero-actions">
-            <a href="#get-involved" className="primary-button">
-              Get Started <ArrowRight size={18} />
+            <a href="#services" className="primary-button">
+              Explore Our Services <ArrowRight size={18} />
             </a>
             <a href="#about" className="secondary-button">
               Discover Our Mission
@@ -90,28 +148,41 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="features" id="how-it-works">
+      <section className="intro" id="about">
+        <span className="eyebrow">A FRIEND OF EVERY TREE</span>
+        <h2>Welcome to VRIKSHAMITRA</h2>
+        <p>
+          VRIKSHAMITRA means Friend of Trees.
+          We envision a connected ecosystem where
+          tree owners, adopters, experts, service
+          providers and organisations work together
+          for a greener future.
+        </p>
+      </section>
+
+      <section className="features" id="services">
         <div className="section-heading">
-          <span className="eyebrow">BE PART OF THE CHANGE</span>
-          <h2>One Mission. Many Ways to Help.</h2>
+          <span className="eyebrow">EXPLORE OUR PLATFORM</span>
+          <h2>Many Ways to Make a Difference</h2>
           <p>
-            A connected community working towards responsible
-            tree conservation and relocation.
+            Whether you want to protect a tree,
+            provide a new home or contribute your
+            expertise, there is a place for you here.
           </p>
         </div>
 
         <div className="feature-grid">
-          {features.map((feature) => {
-            const Icon = feature.icon;
+          {pathways.map((item) => {
+            const Icon = item.icon;
             return (
-              <article className="feature-card" key={feature.title}>
+              <article className="feature-card" key={item.title}>
                 <div className="feature-icon">
                   <Icon size={28} />
                 </div>
-                <h3>{feature.title}</h3>
-                <p>{feature.description}</p>
-                <a href="#get-involved">
-                  Learn more <ArrowRight size={16} />
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+                <a href={item.link}>
+                  {item.action} <ArrowRight size={16} />
                 </a>
               </article>
             );
@@ -119,21 +190,93 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mission" id="about">
-        <span className="eyebrow">OUR PROMISE</span>
+      <section className="audience" id="professionals">
+        <div className="section-heading">
+          <span className="eyebrow">A SHARED GREEN MISSION</span>
+          <h2>Everyone Has a Role to Play</h2>
+          <p>
+            Conservation becomes stronger when
+            individuals and organisations work together.
+          </p>
+        </div>
+
+        <div className="audience-grid">
+          {audiences.map((item) => {
+            const Icon = item.icon;
+            return (
+              <article className="audience-card" key={item.title}>
+                <Icon size={30} />
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="process" id="how-it-works">
+        <div className="section-heading">
+          <span className="eyebrow">HOW IT WORKS</span>
+          <h2>A Thoughtful Journey for Every Tree</h2>
+          <p>
+            Responsible conservation begins with
+            understanding the tree and its needs.
+          </p>
+        </div>
+
+        <div className="process-grid">
+          <article>
+            <span>01</span>
+            <Trees size={30} />
+            <h3>Identify</h3>
+            <p>Share tree details, photographs and location information.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <ClipboardCheck size={30} />
+            <h3>Assess</h3>
+            <p>Evaluate whether preservation or relocation is appropriate.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <MapPin size={30} />
+            <h3>Match</h3>
+            <p>Explore suitable receiving locations and qualified partners.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <Sprout size={30} />
+            <h3>Monitor</h3>
+            <p>Document progress and encourage continued tree care.</p>
+          </article>
+        </div>
+      </section>
+
+      <section className="mission">
+        <Recycle size={38} />
+        <span className="eyebrow">OUR CONSERVATION PRINCIPLES</span>
         <h2>Preserve First. Relocate Responsibly.</h2>
         <p>
-          Relocation is not always the answer. We believe
-          every tree deserves an expert assessment, a suitable
-          destination and continued care.
+          Relocation is not always the answer.
+          Every tree deserves a careful assessment,
+          a suitable destination and continued care.
         </p>
+        <ul>
+          {principles.map((principle) => (
+            <li key={principle}>
+              <Leaf size={17} /> {principle}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="join" id="get-involved">
+        <span className="eyebrow">YOUR JOURNEY STARTS HERE</span>
         <h2>Be a Friend of Trees.</h2>
         <p>
-          Help us create a future where trees are valued,
-          protected and given every possible chance to thrive.
+          Join a growing community committed to
+          protecting trees and creating greener spaces
+          for future generations.
         </p>
         <a href="mailto:hello@vrikshamitra.org" className="primary-button">
           Connect With Us <ArrowRight size={18} />
@@ -142,10 +285,11 @@ export default function Home() {
 
       <footer className="footer">
         <a href="/" className="brand">
-          <TreePine size={25} />
+          <TreePine size={28} />
           <span>VRIKSHAMITRA</span>
         </a>
         <p>Give Trees a Second Life. © 2026 VRIKSHAMITRA.</p>
+        <a href="#about">Back to top ↑</a>
       </footer>
     </main>
   );
