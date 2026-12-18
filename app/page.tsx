@@ -100,6 +100,7 @@ export default function Home() {
           <a href="#services">Services</a>
           <a href="#professionals">Partners</a>
           <a href="/trees">Discover Trees</a>
+          <a href="/report">Report a Tree</a>
         </nav>
 
         <a href="#get-involved" className="nav-button">
