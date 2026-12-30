@@ -680,27 +680,4 @@ img {
   .partner-form {
     padding: 22px;
   }
-
-  .footer {
-    flex-direction: column;
-    text-align: center;
-  }
-}
-
-@media (max-width: 420px) {
-  .brand {
-    font-size: 18px;
-  }
-
-  .hero h1 {
-    font-size: 39px;
-  }
-
-  .hero-actions {
-    flex-direction: column;
-  }
-
-  .hero-actions a {
-    width: 100%;
-  }
 }
